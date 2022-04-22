@@ -3,9 +3,9 @@
   "version": "2.0.0-next.2",
   "private": "true",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "type-check": "tsc"
   },
   "dependencies": {

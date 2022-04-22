@@ -35,8 +35,8 @@
   },
   "scripts": {
     "prebuild": "rimraf dist",
-    "build": "cross-env BABEL_ENV=cjs babel src --root-mode upward --extensions .ts,.tsx -d dist --source-maps",
-    "dev": "node bin/index.js tokens ../../website/theme.ts"
+    "build": "node init && cross-env BABEL_ENV=cjs babel src --root-mode upward --extensions .ts,.tsx -d dist --source-maps",
+    "dev": "node init && node bin/index.js tokens ../../website/theme.ts"
   },
   "dependencies": {
     "@chakra-ui/utils": "^2.0.0-next.1",
